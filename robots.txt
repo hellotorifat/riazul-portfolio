@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://riazul-portfolio.vercel.app/sitemap.xml
